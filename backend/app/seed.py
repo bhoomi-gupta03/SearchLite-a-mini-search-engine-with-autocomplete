@@ -1,0 +1,16 @@
+SAMPLE_DOCS = [
+    ("Binary Search", "Binary search finds a target in a sorted array by halving the search space each step. Runs in O(log n) time."),
+    ("Hash Tables", "A hash table maps keys to values using a hash function. Average lookup, insert and delete are O(1); collisions are handled by chaining or open addressing."),
+    ("Trie Data Structure", "A trie is a prefix tree used for autocomplete and dictionary lookups. Each edge is a character and each path spells a word."),
+    ("Min Heap and Priority Queue", "A min heap keeps the smallest element at the root. Use a size K heap to find the top K elements in O(n log k)."),
+    ("Graph Traversal BFS and DFS", "Breadth first search explores a graph level by level using a queue. Depth first search uses a stack or recursion."),
+    ("Dijkstra Shortest Path", "Dijkstra's algorithm finds shortest paths in a weighted graph with non-negative edges using a priority queue."),
+    ("LRU Cache", "An LRU cache evicts the least recently used entry. A hash map plus a doubly linked list gives O(1) get and put."),
+    ("Dynamic Programming", "Dynamic programming solves problems by combining answers to overlapping subproblems. Memoization and tabulation are the two styles."),
+    ("Quick Sort and Merge Sort", "Merge sort is stable and runs in O(n log n). Quick sort partitions around a pivot and is O(n log n) on average."),
+    ("SQL Indexes", "A B-tree index speeds up lookups and range queries in PostgreSQL. Too many indexes slow down writes."),
+    ("REST API Design", "REST APIs use HTTP verbs on resources: GET to read, POST to create, PUT or PATCH to update, DELETE to remove. Return proper status codes."),
+    ("FastAPI Basics", "FastAPI is a Python web framework built on Pydantic and type hints. It generates OpenAPI documentation automatically."),
+    ("React Hooks", "React hooks such as useState and useEffect let function components hold state and run side effects. Debouncing input uses useEffect with a timer."),
+    ("Inverted Index", "An inverted index maps each term to the documents containing it. Search engines rank results with TF-IDF or BM25."),
+]
